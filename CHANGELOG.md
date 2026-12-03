@@ -1,3 +1,10 @@
+## [1.1.4](https://github.com/beauraines/pig-latin-privacy/compare/v1.1.3...v1.1.4) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** bump undici ([#47](https://github.com/beauraines/pig-latin-privacy/issues/47)) ([478a1c8](https://github.com/beauraines/pig-latin-privacy/commit/478a1c8967d02c55fcc2818d0459f23f495940d9))
+
 ## [1.1.3](https://github.com/beauraines/pig-latin-privacy/compare/v1.1.2...v1.1.3) (2026-09-07)
 
 
