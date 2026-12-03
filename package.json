@@ -1,6 +1,6 @@
 {
   "name": "@beauraines/pig-latin-privacy",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "PGP-style 'encryption' using Pig Latin",
   "main": "src/cli.js",
   "bin": {
