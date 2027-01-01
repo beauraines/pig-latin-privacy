@@ -1,3 +1,9 @@
+## [1.1.6](https://github.com/beauraines/pig-latin-privacy/compare/v1.1.5...v1.1.6) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** bump yargs from 18.2.0 to 18.2.1 ([#52](https://github.com/beauraines/pig-latin-privacy/issues/52)) ([3a5d683](https://github.com/beauraines/pig-latin-privacy/commit/3a5d6836f314316666887d977ad46319ca838fcb))
+
 ## [1.1.5](https://github.com/beauraines/pig-latin-privacy/compare/v1.1.4...v1.1.5) (2026-12-03)
 
 
